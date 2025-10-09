@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" />
+<title>Services</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+<link rel="stylesheet" href="styles.css" />
+ <script src="app.js" defer></script>
+  <script src="banners.js"></script>
+</head>
+<body>
+
+    <div class="container">
+    <header class="header">
+      <div class="toolbar">
+        <div class="logo">
+          <a href="uma.html" class="icon"><img src="https://i.ibb.co/xKN6cz3y/logo.png"alt="logo" class="logo-img" onerror="this.style.display='none'"/></a>
+          <div class="brand"><div class="title">Services</div></div>
+        </div>
+        <div class="icons">
+           <a href="wishlist.html" class="icon"><img src="https://i.ibb.co/nMT5JrxJ/icon.jpg" alt="icon"class="logo-img" onerror="this.style.display='none'"/></a>
+        </div>
+    </header>
+<div class="search" id="searchBar">
+    <form id="searchForm">
+     <div class="box"><span class="icon"><i class="fa-solid fa-magnifying-glass"></i></span>
+  <input type="text" id="searchInput" placeholder="Search for services, ">
+      <select id="langSelect"><option value="hi-IN">Hindi</option><option value="en-US">English</option></select>
+  <span class="icon"><i id="micBtn" class="fa-solid fa-microphone"></i></span>
+</form>
+</div>
+ </div>
+
+<!-- Voice Modal -->
+<div id="voiceModal">
+  <div class="voice-box">
+    <h2>India Seva Hub</h2>
+    <p id="voiceStatus">Try saying something</p>
+
+    <!-- Mic Button (id added for JS) -->
+    <button class="mic-btn" id="micBtnModal"><i id="micBtn" class="fa-solid fa-microphone"></i></button>
+
+    <!-- Waveform Animation -->
+    <div class="voice-wave" id="waveform">
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+    <!-- Try Again Button -->
+    <button id="tryAgainBtn" style="display:none;">Try Again</button>
+  </div>
+</div>
+
+<section class="services" id="servicesList">
+<div class="grid">
+<div class="card" data-name="Electrician"><img alt="ELECTRICIAN" src="https://i.ibb.co/vCnHp64N/ELECTRICIAN.png"/></div>
+<div class="card" data-name="Plumber"><img alt="PLUMBER" src="https://i.ibb.co/xKr51h5h/PLUMBER.png"/></div>
+<div class="card" data-name="Painter"><img alt="PAINTER" src="https://i.ibb.co/ymr37B5Q/PAINTER.png"/></div>
+<div class="card" data-name="Carpenter"><img alt="CARPENTER" src="https://i.ibb.co/Gv9snyJR/CARPENTER.png"/></div>
+<div class="card" data-name="Labour"><img alt="LABOUR" src="https://i.ibb.co/rL7n8tc/LABOUR.jpg"/></div>
+<div class="card" data-name="Mason"><img alt="MASON" src="https://i.ibb.co/1YwgXjsQ/MASON.png"/></div>
+<div class="card" data-name="Blacksmith"><img alt="BLACKSMITH" src="https://i.ibb.co/CK2b4jZj/BLACKSMITH.jpg"/></div>
+<div class="card" data-name="False-Ceiling"><img alt="FALSE-CEILING" src="https://i.ibb.co/hxVWYGdN/FALSE-CEILING.jpg"/></div>
+<div class="card" data-name="Sweeper"><img alt="SWEEPER" src="https://i.ibb.co/9mMQtKPT/SWEEPER.jpg"/></div>
+<div class="card" data-name="Tiler"><img alt="TILER" src="https://i.ibb.co/hF29t0rj/TILER.jpg"/></div>
+<div class="card" data-name="Property-Dealing"><img alt="PROPERTY-DEALING" src="https://i.ibb.co/gMmGTWXN/PROPERTY-DEALING.jpg"/></div>
+<div class="card" data-name="Insurance"><img alt="INSURANCE" src="https://i.ibb.co/tTt5DqsW/INSURANCE.jpg"/></div>
+</div>
+
+      
+  
+
+    <nav class="footer-nav">
+    <div class="bar">
+      <a class="navItem" href="home.html"><div class="small"><img src="https://i.ibb.co/dwP3jzk9/HOME.jpg" alt="HOME"></div></a>
+       <a class="navItem" href="services.html"><div class="small"><img src="https://i.ibb.co/wZYvgW69/Services.jpg" alt="Services" ></div></a>
+      <a class="navItem" href="video.html"><div class="small"><img src="https://i.ibb.co/YT07DLR2/BOOKINGS.jpg" alt="BOOKINGS"></div></a>
+      <a class="navItem" href="my orders.html"><div class="small"><img src="https://i.ibb.co/VYm3rVnW/PROFILE.jpg" alt="PROFILE"></div></a>
+      <a class="navItem" href="profile.html"><div class="small"><img src="https://i.ibb.co/dwL3y6BF/Support.jpg" alt="Support" ></div></a>
+    </div>
+  </nav>
+</div>
+</body>
+</html>
